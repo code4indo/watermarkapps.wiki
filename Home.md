@@ -50,3 +50,16 @@ Untuk menambahkan file `docker-compose.yml` ke repository asli setelah Anda mela
 - Jika pemilik repository asli menerima perubahan Anda, mereka akan menggabungkan (merge) Pull Request Anda ke dalam branch utama (master) dari repository asli.
 
 Dengan mengikuti langkah-langkah ini, Anda dapat berkontribusi pada repository asli dengan cara yang terorganisir dan efisien. Ingat bahwa penerimaan Pull Request tergantung pada pemilik repository asli dan mungkin memerlukan beberapa iterasi dan komunikasi.
+
+
+### Disisi repo Asli 
+
+Berikut adalah langkah-langkah yang dilakukan oleh pemilik asli repository setelah menerima Pull Request:
+
+1. **Review Pull Request**: Periksa perubahan pada Pull Request.
+2. **Diskusi (jika diperlukan)**: Berikan komentar atau diskusi pada Pull Request.
+3. **Tes dan Verifikasi Perubahan**: Lakukan tes pada perubahan yang diusulkan.
+4. **Merge Pull Request**: Klik tombol "Merge pull request" pada GitHub.
+5. **Konfirmasi Merge**: Pilih opsi merge yang diinginkan (misalnya, "Create a merge commit").
+6. **Tutup Pull Request**: Setelah berhasil merge, Pull Request akan secara otomatis ditutup oleh GitHub.
+7. **Hapus Branch (opsional)**: Hapus branch feature yang telah digabung, jika tidak lagi diperlukan.
